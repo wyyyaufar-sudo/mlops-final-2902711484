@@ -19,7 +19,7 @@ TARGET_COL = "Machine failure"
 
 BEST_PARAMS = {
     "n_estimators": 300,
-    "max_depth": None,
+    "max_depth": 2,
     "random_state": 42,
 }
 
